@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demand Portal — prototype</title>
+    <link rel="stylesheet" href="static/styles.css" />
+    <link rel="icon" href="data:," />
+    <script src="static/profile-menu.js" defer></script>
+  </head>
+  <body>
+    <!-- The whole portal renders in here; app.js owns the document from first paint. -->
+    <div id="app" class="boot">
+      <p class="boot-line">Loading the prototype database…</p>
+    </div>
+    <noscript>
+      <p class="boot-line">
+        This build of the portal runs entirely in the browser, so JavaScript has to be enabled.
+      </p>
+    </noscript>
+    <script src="vendor/nunjucks.min.js"></script>
+    <script src="vendor/sql-wasm.js"></script>
+    <script src="portal.js"></script>
+  </body>
+</html>
